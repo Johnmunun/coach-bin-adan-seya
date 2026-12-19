@@ -1,0 +1,87 @@
+// Tout le contenu factuel du site se modifie ici.
+
+export const contact = {
+  email: 'seyaadan83@gmail.com',
+  phoneLabel: '+243 858 703 809',
+  whatsapp: '243858703809',
+};
+
+export const whatsappLink = (text) =>
+  `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(text)}`;
+
+export const hello = 'Bonjour Coach Bin Adan, je vous contacte depuis votre portfolio.';
+
+// Renseigner url pour transformer un nom en lien.
+export const socials = [
+  {
+    network: 'TikTok',
+    accounts: [
+      { name: '@wwwcoachbinadan', url: 'https://www.tiktok.com/@wwwcoachbinadan' },
+      { name: '@wwwadalbertseya', url: 'https://www.tiktok.com/@wwwadalbertseya' },
+    ],
+  },
+  { network: 'YouTube', accounts: [{ name: 'Coach Bin Adan', url: null }] },
+  { network: 'Facebook', accounts: [{ name: 'Coach Bin Adan', url: null }] },
+];
+
+export const nav = [
+  ['À propos', '#a-propos'],
+  ['Compétences', '#competences'],
+  ['Parcours', '#parcours'],
+  ['Réalisations', '#realisations'],
+  ['Formations', '#formations'],
+  ['Services', '#services'],
+  ['Contact', '#contact'],
+];
+
+export const goals = [
+  'Faire progresser la maîtrise des cérémonies et la prise de parole en public.',
+  "Relever l'image du service ORL au Congo.",
+  "Tenir de grandes conférences pour relever l'Afrique.",
+  'Adapter la communication à chaque domaine.',
+];
+
+export const skills = {
+  scene: ['Maîtrise des cérémonies', 'Coaching professionnel', 'Management événementiel'],
+  consultation: ['Technique ORL', 'Audiologie', 'Appareils ORL'],
+};
+
+export const journey = [
+  { year: 2019, roles: [{ title: 'Maître de cérémonie, coach et conférencier' }] },
+  { year: 2021, roles: [{ title: 'Manager événementiel' }] },
+  {
+    year: 2023,
+    roles: [
+      { title: 'CEO', place: 'OMA-NOVA SARL' },
+      { title: 'Technicien supérieur en ORL et audiologiste-prothésiste' },
+    ],
+  },
+];
+
+export const education = [
+  {
+    field: 'Communication et parole',
+    items: [
+      ['Master en communication', 'BYU, Amérique'],
+      ['Art oratoire et prise de parole en public', "L'Oratoire de France"],
+      ['Anglais parlé et écrit', 'HKC'],
+    ],
+  },
+  {
+    field: 'Santé',
+    items: [
+      ['Licence en gestion et administration des institutions de santé', 'IUC'],
+      ['Formation professionnelle en ORL et audiologie', 'Tanganyika Care, Bujumbura, Burundi'],
+      ["Médecine d'urgence et de catastrophe", 'AMUCAB, Belgique'],
+    ],
+  },
+  { field: 'Accueil', items: [['Diplôme en hospitalité', 'Ukarimu']] },
+];
+
+export const services = [
+  { name: 'Maîtrise de cérémonie', detail: 'Cérémonies officielles, conférences, mariages.' },
+  { name: 'Consultation ORL et audiologie', detail: "Pour l'oreille et l'audition." },
+  { name: 'Management événementiel', detail: "Organisation et conduite d'événements." },
+  { name: 'Communication', detail: 'Une communication adaptée à votre domaine.' },
+  { name: 'Formation professionnelle', detail: "MC, orateurs et hôtesses d'accueil." },
+];
