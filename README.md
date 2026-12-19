@@ -11,4 +11,4 @@ Photos : `public/img/`.
 
 À chaque envoi sur la branche `main`, GitHub Actions publie le site sur GitHub Pages (`.github/workflows/pages.yml`).
 
-À l'achat du domaine, ajouter dans `index.html` l'adresse canonique et une image de partage (`og:image`), qui exigent une adresse complète.
+Adresse du site : https://johnmunun.github.io/coach-bin-adan-seya/. Si le domaine change, corriger `canonical` et `og:url` dans `index.html`.
