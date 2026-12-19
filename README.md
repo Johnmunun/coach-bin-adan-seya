@@ -11,4 +11,4 @@ Photos : `public/img/`.
 
 À chaque envoi sur la branche `main`, GitHub Actions publie le site sur GitHub Pages (`.github/workflows/pages.yml`).
 
-Adresse du site : https://johnmunun.github.io/coach-bin-adan-seya/. Si le domaine change, corriger `canonical` et `og:url` dans `index.html`.
+Adresse du site : https://www.coachbinadan.site/. Si le domaine change, corriger `canonical` et `og:url` dans `index.html`.
