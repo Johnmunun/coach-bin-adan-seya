@@ -45,13 +45,13 @@ export default function Contact({ service, setService }) {
     );
 
   const row = 'relative pl-12';
-  const icon = 'absolute left-0 top-1.5';
+  const icon = 'absolute left-0 top-1.5 text-primary';
 
   return (
     <section id="contact" data-theme="clair" className="section bg-base-200">
       <div className="page grid gap-x-6 gap-y-8 max-md:grid-cols-[minmax(0,1fr)] md:grid-cols-12">
-        <h2 className="titre md:col-span-12">Parlons de votre projet</h2>
-        <dl className="grid content-start gap-x-4 gap-y-6 sm:max-md:grid-cols-2 md:col-span-5">
+        <h2 className="titre md:col-span-12">Parlons de <em>votre projet</em></h2>
+        <dl data-theme="nuit" className="card grid content-start gap-x-4 gap-y-6 p-6 sm:max-md:grid-cols-2 md:col-span-5 lg:p-9">
           <div className={row}>
             <dt className="doux"><BrandIcon name="WhatsApp" size={28} className={icon} />WhatsApp</dt>
             <dd>
@@ -80,7 +80,7 @@ export default function Contact({ service, setService }) {
           ))}
         </dl>
 
-        <form noValidate onSubmit={submit} className="grid content-start gap-5 card bg-base-100 p-5 md:col-span-7 lg:col-span-6 lg:col-start-7 lg:p-8">
+        <form noValidate onSubmit={submit} className="grid content-start gap-5 card bg-base-100 p-5 md:col-span-7 lg:p-9">
           <div>
             <label htmlFor="nom" className="flex items-center gap-2 font-semibold"><User size={18} aria-hidden="true" />Votre nom</label>
             <input id="nom" placeholder="Votre nom complet" autoComplete="name" value={name} onChange={(event) => setName(event.target.value)} className={`input input-lg mt-1.5 w-full text-base ${errors.nom ? 'input-error' : ''}`} {...invalid('nom')} />

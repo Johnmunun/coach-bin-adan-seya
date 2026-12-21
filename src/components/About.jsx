@@ -15,16 +15,21 @@ export default function About() {
   return (
     <section id="a-propos" data-theme="clair" className="section bg-base-100">
       <div className="page grid items-center gap-x-16 gap-y-10 md:grid-cols-[2fr_3fr]">
+        <div className="relative max-md:mb-4 max-md:ml-4">
+        <svg viewBox="0 0 400 500" preserveAspectRatio="none" aria-hidden="true" className="absolute -bottom-6 -left-6 h-[88%] w-[80%] text-primary">
+          <path fill="currentColor" d="M40 0C-14 70 34 130 12 214C-8 292 -6 350 14 420C28 474 60 500 110 494C190 484 250 508 340 492C384 484 400 462 400 420V0Z" />
+        </svg>
         <img
           src="./img/orl-768.webp"
           width="768"
           height="1024"
           loading="lazy"
           alt="Coach Bin Adan Seya en blouse blanche, stéthoscope autour du cou"
-          className="aspect-[4/5] w-full rounded-box object-cover object-top"
+          className="devoile relative aspect-[4/5] w-full rounded-box object-cover object-top"
         />
+        </div>
         <div>
-          <h2 className="titre">Une voix, deux métiers</h2>
+          <h2 className="titre">Une voix, <em>deux métiers</em></h2>
           <p className="mt-5 max-w-[60ch] doux">
             Je suis maître de cérémonie, coach et conférencier. Je suis aussi technicien supérieur en
             ORL et audiologiste-prothésiste. Un métier apprend à s'exprimer, l'autre aide à entendre.

@@ -5,7 +5,7 @@ import { hello, whatsappLink } from '../data/profile.js';
 // Onde sonore : un bord ondulé et deux échos. Verticale sur ordinateur, horizontale sur mobile.
 function Wave({ className, viewBox, edge, close, echoes }) {
   return (
-    <svg viewBox={viewBox} preserveAspectRatio="none" aria-hidden="true" className={`absolute inset-0 size-full overflow-visible ${className}`}>
+    <svg viewBox={viewBox} preserveAspectRatio="none" aria-hidden="true" className={`onde absolute inset-0 size-full overflow-visible ${className}`}>
       <path d={`${edge} ${close}`} className="fill-jaune" />
       {echoes.map((transform, index) => (
         <path key={transform} d={edge} transform={transform} vectorEffect="non-scaling-stroke" strokeWidth={index ? 1.5 : 2.5} className="echo fill-none stroke-jaune" style={{ animationDelay: `${index * 0.4}s` }} />
@@ -18,7 +18,7 @@ export default function Hero() {
   return (
     <section id="accueil" className="relative overflow-hidden pt-16 lg:min-h-[min(100svh,50rem)]">
       <div className="page grid items-center gap-y-10 pt-8 lg:min-h-[calc(min(100svh,50rem)-4rem)] lg:grid-cols-2 lg:pt-0">
-        <div className="lg:pr-12">
+        <div className="arrivee lg:pr-12">
           <p className="text-lg font-medium">Bonjour, je suis</p>
           <h1 className="mt-1 text-[clamp(2.4rem,5vw,4rem)] leading-[1.1]">
             Coach <em className="block text-jaune">Bin Adan Seya</em>
@@ -43,7 +43,7 @@ export default function Hero() {
             echoes={['translate(0 -13)', 'translate(0 -25)']}
           />
           <Wave
-            className="max-lg:hidden"
+            className="max-lg:hidden [--depuis:35%_0] [--echo:-9px_0]"
             viewBox="0 0 640 736"
             edge="M196 0C70 92 176 210 96 330C26 436 18 596 120 736"
             close="H640V0Z"

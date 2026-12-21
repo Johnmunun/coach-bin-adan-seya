@@ -1,5 +1,6 @@
 import { Building2, CalendarDays, Ear, Mic } from 'lucide-react';
 import IconBadge from './IconBadge.jsx';
+import WaveEdge from './WaveEdge.jsx';
 import { journey } from '../data/profile.js';
 
 const icons = {
@@ -30,10 +31,11 @@ function VoiceBars({ step, steps }) {
 
 export default function Journey() {
   return (
-    <section id="parcours" data-theme="clair" className="section overflow-clip bg-base-100">
+    <section id="parcours" data-theme="clair" className="section relative overflow-x-clip bg-base-100">
+      <WaveEdge className="text-nuit" />
       <div className="page">
         <div className="relative z-10 md:max-w-[24rem] lg:max-w-[30rem]">
-          <h2 className="text-[clamp(2.5rem,6vw,4.5rem)] leading-none">Parcours</h2>
+          <h2 className="titre"><em>Parcours</em></h2>
           <p className="mt-4 text-lg">De la scène à la direction <span className="whitespace-nowrap">d'OMA-NOVA</span>, en passant par l'ORL.</p>
         </div>
         <ol className="mt-8 grid gap-y-8 md:-mt-20 md:grid-cols-[1fr_1fr_1.3fr] lg:-mt-28">
@@ -41,7 +43,7 @@ export default function Journey() {
             <li key={year} className="etape flex flex-col">
               <VoiceBars step={step} steps={journey.length} />
               <div data-theme="nuit" className={`flex-1 p-6 max-md:rounded-b-3xl lg:p-8 ${step === 0 ? 'md:rounded-bl-3xl' : 'md:border-l md:border-white/15'} ${step === journey.length - 1 ? 'md:rounded-br-3xl' : ''}`}>
-                <p className="font-titre text-[clamp(3.5rem,7.5vw,6rem)] font-bold italic leading-none text-jaune lining-nums">{year}</p>
+                <p className="font-titre text-[clamp(3.5rem,7.5vw,6rem)] font-bold italic leading-none text-primary lining-nums">{year}</p>
                 <ul className="mt-6 grid gap-6">
                   {roles.map(({ title, place }, index) => (
                     <li key={title} className="flex gap-4">

@@ -36,9 +36,9 @@ export default function Work() {
   return (
     <section id="realisations" data-theme="clair" className="section bg-base-200">
       <div className="page">
-        <h2 className="titre">Réalisations</h2>
+        <h2 className="titre"><em>Réalisations</em></h2>
 
-        <article data-theme="nuit" className="card mt-8 grid overflow-hidden md:grid-cols-2 lg:mt-10">
+        <article data-theme="nuit" className="card mt-8 grid overflow-hidden md:grid-cols-[7fr_5fr] lg:mt-10">
           <img
             src="./img/ceremonie-914.webp"
             srcSet="./img/ceremonie-560.webp 560w, ./img/ceremonie-914.webp 914w"
@@ -47,11 +47,11 @@ export default function Work() {
             height="1080"
             loading="lazy"
             alt="Cérémonie de remise de certificats : des lauréats en toque lèvent le poing derrière les membres du présidium"
-            className="aspect-[6/5] h-full w-full object-cover object-[50%_25%] md:aspect-square"
+            className="aspect-[6/5] h-full w-full object-cover object-[50%_25%] md:aspect-[5/4]"
           />
           <div className="self-center p-6 lg:p-12">
             <p className="badge badge-primary badge-lg font-semibold"><Award size={17} aria-hidden="true" />Coach formateur</p>
-            <h3 className="mt-4 text-xl lg:text-2xl">Former des MC, des orateurs et des hôtesses d'accueil</h3>
+            <h3 className="mt-4 text-2xl lg:text-[2rem] lg:leading-tight">Former des MC, des orateurs et des hôtesses d'accueil</h3>
             <p className="doux mt-3">
               Des formations à la maîtrise des cérémonies, à la prise de parole en public et à
               l'accueil.
@@ -74,10 +74,10 @@ export default function Work() {
           </ul>
         </article>
 
-        <ul className="mt-12 grid gap-4 md:grid-cols-3 lg:gap-5">
+        <ul className="mt-12 grid divide-base-300 border-t-2 border-base-content max-md:divide-y md:grid-cols-3 md:divide-x">
           {others.map(([icon, title, role, text]) => (
-            <li key={title} className="card flex-row gap-4 bg-base-100 p-5 lg:p-6">
-              <IconBadge icon={icon} />
+            <li key={title} className="flex gap-4 py-6 md:px-6 md:first:pl-0 md:last:pr-0">
+              <IconBadge icon={icon} tone="nuit" />
               <div>
               <h3 className="text-lg">{title}</h3>
               <p className="mt-1 font-medium">{role}</p>
