@@ -43,7 +43,7 @@ export const goals = [
 
 export const skills = {
   scene: ['Maîtrise des cérémonies', 'Coaching professionnel', 'Management événementiel'],
-  consultation: ['Technique ORL', 'Audiologie', 'Appareils ORL'],
+  consultation: ['ORL médical', 'Audiologie', 'Appareils ORL'],
 };
 
 export const journey = [
@@ -75,7 +75,7 @@ export const education = [
       ["Médecine d'urgence et de catastrophe", 'AMUCAB, Belgique'],
     ],
   },
-  { field: 'Accueil', items: [['Diplôme en hospitalité', 'Ukarimu']] },
+  { field: 'Accueil', items: [['Hospitalière', 'Ukarimu']] },
 ];
 
 export const services = [
