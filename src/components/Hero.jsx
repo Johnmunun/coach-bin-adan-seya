@@ -23,13 +23,13 @@ export default function Hero() {
           <h1 className="mt-1 text-[clamp(2.4rem,5vw,4rem)] leading-[1.1]">
             Coach <em className="block text-jaune">Bin Adan Seya</em>
           </h1>
-          <p className="mt-4 max-w-[42ch] text-cendre lg:text-lg">
+          <p className="mt-4 max-w-[42ch] doux lg:text-lg">
             Maître de cérémonie, coach, conférencier et audiologiste-prothésiste.
           </p>
           <p className="mt-4 font-titre text-xl italic lg:text-2xl">Dompter la parole, c'est dompter le monde.</p>
           <div className="mt-7 flex flex-wrap gap-3">
-            <a href="#realisations" className="btn btn-jaune max-sm:flex-auto max-sm:px-3">Voir les réalisations <ArrowRight size={18} aria-hidden="true" className="max-[25rem]:hidden" /></a>
-            <a href={whatsappLink(hello)} target="_blank" rel="noreferrer" className="btn btn-trait max-sm:flex-auto max-sm:px-3">
+            <a href="#realisations" className="btn btn-primary btn-lg text-base max-sm:flex-auto max-sm:px-3">Voir les réalisations <ArrowRight size={18} aria-hidden="true" className="max-[25rem]:hidden" /></a>
+            <a href={whatsappLink(hello)} target="_blank" rel="noreferrer" className="btn btn-outline btn-lg text-base max-sm:flex-auto max-sm:px-3">
               <BrandIcon name="WhatsApp" /> WhatsApp
             </a>
           </div>

@@ -6,27 +6,29 @@ const icons = { 'Communication et parole': Mic, Santé: HeartPulse, Accueil: Con
 
 export default function Education() {
   return (
-    <section id="formations" className="section bg-white text-nuit">
+    <section id="formations" data-theme="clair" className="section bg-base-100">
       <div className="page">
-      <h2 className="titre">Formations et diplômes</h2>
-      <div className="mt-6 lg:mt-8">
-        {education.map(({ field, items }) => (
-          <div key={field} className="grid gap-x-10 gap-y-4 border-t border-nuit/20 py-6 md:grid-cols-[1fr_3fr]">
-            <h3 className="flex items-center gap-3 self-start text-lg">
-              <IconBadge icon={icons[field] ?? GraduationCap} tone="nuit" />
-              {field}
-            </h3>
-            <ul className="grid gap-4 md:pt-2.5">
-              {items.map(([title, school]) => (
-                <li key={title} className="grid gap-x-8 lg:grid-cols-[3fr_2fr]">
-                  <span className="font-medium">{title}</span>
-                  <span className="flex gap-2 text-gris"><MapPin size={17} aria-hidden="true" className="mt-1 shrink-0 text-nuit" />{school}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
+        <h2 className="titre">Formations et diplômes</h2>
+        <div className="mt-8 grid gap-4 lg:grid-cols-2 lg:gap-5">
+          {education.map(({ field, items }) => (
+            <div key={field} className={`card bg-base-200 ${items.length === 1 ? 'lg:col-span-2' : ''}`}>
+              <div className={`card-body p-6 lg:p-8 ${items.length === 1 ? 'lg:flex-row lg:items-center lg:gap-12' : ''}`}>
+                <h3 className="card-title gap-3 text-xl">
+                  <IconBadge icon={icons[field] ?? GraduationCap} tone="nuit" />
+                  {field}
+                </h3>
+                <ul className="divide-y divide-base-300">
+                  {items.map(([title, school]) => (
+                    <li key={title} className="py-4 text-base last:pb-0">
+                      <p className="font-semibold leading-snug">{title}</p>
+                      <p className="doux mt-1.5 flex items-center gap-1.5"><MapPin size={16} aria-hidden="true" className="shrink-0" />{school}</p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

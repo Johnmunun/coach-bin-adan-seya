@@ -1,4 +1,5 @@
-import { Award, Building2, Clapperboard, Globe, Laugh } from 'lucide-react';
+import { useRef, useState } from 'react';
+import { Award, Building2, ChevronLeft, ChevronRight, Clapperboard, Globe, Laugh, X } from 'lucide-react';
 import IconBadge from './IconBadge.jsx';
 
 const shows = [
@@ -26,12 +27,18 @@ const others = [
 ];
 
 export default function Work() {
+  const dialog = useRef(null);
+  const [current, setCurrent] = useState(0);
+  const shown = shows[current];
+  const open = (index) => { setCurrent(index); dialog.current.showModal(); };
+  const move = (step) => setCurrent((current + step + shows.length) % shows.length);
+
   return (
-    <section id="realisations" className="clair section">
+    <section id="realisations" data-theme="clair" className="section bg-base-200">
       <div className="page">
         <h2 className="titre">Réalisations</h2>
 
-        <article className="mt-8 grid overflow-hidden rounded-2xl bg-white md:grid-cols-2 lg:mt-10">
+        <article data-theme="nuit" className="card mt-8 grid overflow-hidden md:grid-cols-2 lg:mt-10">
           <img
             src="./img/ceremonie-914.webp"
             srcSet="./img/ceremonie-560.webp 560w, ./img/ceremonie-914.webp 914w"
@@ -43,9 +50,9 @@ export default function Work() {
             className="aspect-[6/5] h-full w-full object-cover object-[50%_25%] md:aspect-square"
           />
           <div className="self-center p-6 lg:p-12">
-            <p className="etiquette"><Award size={17} aria-hidden="true" />Coach formateur</p>
+            <p className="badge badge-primary badge-lg font-semibold"><Award size={17} aria-hidden="true" />Coach formateur</p>
             <h3 className="mt-4 text-xl lg:text-2xl">Former des MC, des orateurs et des hôtesses d'accueil</h3>
-            <p className="mt-3 text-gris">
+            <p className="doux mt-3">
               Des formations à la maîtrise des cérémonies, à la prise de parole en public et à
               l'accueil.
             </p>
@@ -56,9 +63,11 @@ export default function Work() {
           <h3 className="flex items-center gap-3 text-xl"><IconBadge icon={Laugh} tone="nuit" small />Trois spectacles humoristiques</h3>
           {/* Colonnes proportionnelles aux images : même hauteur, aucun recadrage. */}
           <ul className="mt-5 grid grid-cols-[0.794fr_0.743fr] gap-x-4 gap-y-6 md:grid-cols-[1.500fr_0.794fr_0.743fr] lg:gap-x-5">
-            {shows.map(({ title, image, width, height, alt }) => (
+            {shows.map(({ title, image, width, height, alt }, index) => (
               <li key={title} className="affiche max-md:first:col-span-2">
-                <img src={`./img/${image}.webp`} width={width} height={height} loading="lazy" alt={alt} className="w-full rounded-xl" />
+                <button type="button" onClick={() => open(index)} aria-label={`Agrandir l'image : ${title}`} className="block w-full overflow-hidden rounded-box">
+                  <img src={`./img/${image}.webp`} width={width} height={height} loading="lazy" alt={alt} className="w-full" />
+                </button>
                 <h4 className="mt-3 text-lg leading-snug">{title}</h4>
               </li>
             ))}
@@ -67,17 +76,39 @@ export default function Work() {
 
         <ul className="mt-12 grid gap-4 md:grid-cols-3 lg:gap-5">
           {others.map(([icon, title, role, text]) => (
-            <li key={title} className="flex gap-4 rounded-2xl bg-white p-5 lg:p-6">
+            <li key={title} className="card flex-row gap-4 bg-base-100 p-5 lg:p-6">
               <IconBadge icon={icon} />
               <div>
               <h3 className="text-lg">{title}</h3>
               <p className="mt-1 font-medium">{role}</p>
-              {text && <p className="mt-1 text-gris">{text}</p>}
+              {text && <p className="doux mt-1">{text}</p>}
               </div>
             </li>
           ))}
         </ul>
       </div>
+
+      <dialog
+        ref={dialog}
+        data-theme="nuit"
+        aria-label={shown.title}
+        className="modal bg-black/75 text-white"
+        onKeyDown={(event) => {
+          if (event.key === 'ArrowLeft') move(-1);
+          if (event.key === 'ArrowRight') move(1);
+        }}
+      >
+        <div className="modal-box flex w-auto max-w-[min(94vw,60rem)] flex-col p-3 sm:p-4">
+          <img src={`./img/${shown.image}.webp`} width={shown.width} height={shown.height} loading="lazy" alt={shown.alt} className="mx-auto max-h-[72svh] w-auto rounded-lg object-contain" />
+          <div className="mt-3 flex items-center gap-2">
+            <p className="flex-1 font-titre text-lg font-bold leading-snug">{shown.title}</p>
+            <button type="button" className="btn btn-square btn-outline" aria-label="Image précédente" onClick={() => move(-1)}><ChevronLeft aria-hidden="true" /></button>
+            <button type="button" className="btn btn-square btn-outline" aria-label="Image suivante" onClick={() => move(1)}><ChevronRight aria-hidden="true" /></button>
+            <form method="dialog"><button className="btn btn-square btn-primary" aria-label="Fermer"><X aria-hidden="true" /></button></form>
+          </div>
+        </div>
+        <form method="dialog" className="modal-backdrop"><button tabIndex={-1}>Fermer</button></form>
+      </dialog>
     </section>
   );
 }

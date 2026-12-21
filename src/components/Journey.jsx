@@ -30,7 +30,7 @@ function VoiceBars({ step, steps }) {
 
 export default function Journey() {
   return (
-    <section id="parcours" className="overflow-clip bg-white pb-[clamp(4rem,8vw,6.5rem)] pt-[clamp(4rem,8vw,6.5rem)] text-nuit">
+    <section id="parcours" data-theme="clair" className="section overflow-clip bg-base-100">
       <div className="page">
         <div className="relative z-10 md:max-w-[24rem] lg:max-w-[30rem]">
           <h2 className="text-[clamp(2.5rem,6vw,4.5rem)] leading-none">Parcours</h2>
@@ -40,7 +40,7 @@ export default function Journey() {
           {journey.map(({ year, roles }, step) => (
             <li key={year} className="etape flex flex-col">
               <VoiceBars step={step} steps={journey.length} />
-              <div className={`carte flex-1 bg-nuit p-6 text-white max-md:rounded-b-3xl lg:p-8 ${step === 0 ? 'md:rounded-bl-3xl' : 'md:border-l md:border-white/15'} ${step === journey.length - 1 ? 'md:rounded-br-3xl' : ''}`}>
+              <div data-theme="nuit" className={`flex-1 p-6 max-md:rounded-b-3xl lg:p-8 ${step === 0 ? 'md:rounded-bl-3xl' : 'md:border-l md:border-white/15'} ${step === journey.length - 1 ? 'md:rounded-br-3xl' : ''}`}>
                 <p className="font-titre text-[clamp(3.5rem,7.5vw,6rem)] font-bold italic leading-none text-jaune lining-nums">{year}</p>
                 <ul className="mt-6 grid gap-6">
                   {roles.map(({ title, place }, index) => (
@@ -48,7 +48,7 @@ export default function Journey() {
                       <IconBadge icon={icons[year][index]} />
                       <div>
                         <h3 className="text-lg lg:text-xl">{title}</h3>
-                        <p className="mt-1 text-cendre">{place ? `${place}, depuis ${year}` : `Depuis ${year}`}</p>
+                        <p className="doux mt-1">{place ? `${place}, depuis ${year}` : `Depuis ${year}`}</p>
                       </div>
                     </li>
                   ))}

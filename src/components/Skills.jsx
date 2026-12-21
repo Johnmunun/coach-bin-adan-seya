@@ -11,35 +11,33 @@ const groups = [
 export default function Skills() {
   return (
     <section id="competences" className="section">
-      <div className="page grid items-center gap-x-16 gap-y-10 md:grid-cols-[3fr_2fr]">
-        <div>
-          <h2 className="titre">Compétences</h2>
-          <dl className="mt-6">
-            {groups.map(([title, items, icons]) => (
-              <div key={title} className="grid gap-x-8 gap-y-3 border-t border-white/20 py-5 lg:grid-cols-[10rem_1fr]">
-                <dt className="pt-1 font-titre text-lg font-bold text-jaune">{title}</dt>
-                <dd>
-                  <ul className="grid gap-x-6 gap-y-3 font-medium sm:grid-cols-2">
-                    {items.map((item, index) => (
-                      <li key={item} className="flex items-center gap-3 leading-snug">
-                        <IconBadge icon={icons[index]} tone="charbon" small />
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </dd>
+      <div className="page">
+        <h2 className="titre">Compétences</h2>
+        <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-[1.15fr_1fr_1fr] lg:gap-5">
+          <img
+            src="./img/radio-478.webp"
+            width="478"
+            height="633"
+            loading="lazy"
+            alt="Coach Bin Adan Seya au micro de Top Lualaba FM, casque sur les oreilles"
+            className="aspect-[4/5] size-full rounded-box object-cover lg:row-span-2 lg:aspect-auto lg:min-h-[32rem]"
+          />
+          {groups.map(([title, items, icons], group) => (
+            <div key={title} className={`card ${group === 0 ? 'bg-primary text-primary-content' : 'bg-base-200'} ${group === 2 ? 'lg:col-span-2' : ''}`}>
+              <div className="card-body gap-5 p-6 lg:p-7">
+                <h3 className="card-title text-xl">{title}</h3>
+                <ul className={`grid gap-4 font-medium ${group === 2 ? 'sm:grid-cols-2 md:max-lg:grid-cols-1' : ''}`}>
+                  {items.map((item, index) => (
+                    <li key={item} className="flex items-center gap-3 text-base leading-snug">
+                      <IconBadge icon={icons[index]} tone={group === 0 ? 'nuit' : 'jaune'} small />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
               </div>
-            ))}
-          </dl>
+            </div>
+          ))}
         </div>
-        <img
-          src="./img/radio-478.webp"
-          width="478"
-          height="633"
-          loading="lazy"
-          alt="Coach Bin Adan Seya au micro de Top Lualaba FM, casque sur les oreilles"
-          className="aspect-[4/5] w-full rounded-2xl object-cover"
-        />
       </div>
     </section>
   );

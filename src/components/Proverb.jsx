@@ -2,7 +2,7 @@ import { Quote } from 'lucide-react';
 
 export default function Proverb() {
   return (
-    <section className="grid items-center bg-charbon md:grid-cols-2">
+    <section className="grid items-center bg-base-200 md:grid-cols-2">
       <img
         src="./img/micro-1080.webp"
         srcSet="./img/micro-640.webp 640w, ./img/micro-1080.webp 1080w"
