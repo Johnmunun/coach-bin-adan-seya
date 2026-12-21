@@ -1,4 +1,4 @@
-import { ArrowUp, Mail } from 'lucide-react';
+import { ArrowUp, Mail, MapPin } from 'lucide-react';
 import BrandIcon from './BrandIcon.jsx';
 import { contact, hello, nav, socials, whatsappLink } from '../data/profile.js';
 
@@ -21,6 +21,7 @@ export default function Footer() {
         <div>
           <a href={whatsappLink(hello)} target="_blank" rel="noreferrer" className="link link-hover flex items-center gap-2 py-0.5"><BrandIcon name="WhatsApp" size={18} />{contact.phoneLabel}</a>
           <a href={`mailto:${contact.email}`} className="link link-hover flex items-center gap-2 py-0.5"><Mail size={18} aria-hidden="true" />{contact.email}</a>
+          <p className="flex items-center gap-2 py-0.5"><MapPin size={18} aria-hidden="true" />{contact.place}</p>
           {accounts.map(({ network, name, url }) => (
             <a key={url} href={url} target="_blank" rel="me noreferrer" className="link link-hover flex items-center gap-2 py-0.5"><BrandIcon name={network} size={18} />{name}</a>
           ))}

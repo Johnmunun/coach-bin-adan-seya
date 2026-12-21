@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Briefcase, Mail, MessageSquareText, User } from 'lucide-react';
+import { Briefcase, Mail, MapPin, MessageSquareText, User } from 'lucide-react';
 import BrandIcon from './BrandIcon.jsx';
 import { contact, hello, services, socials, whatsappLink } from '../data/profile.js';
 
@@ -63,6 +63,10 @@ export default function Contact({ service, setService }) {
             <dd>
               <a href={`mailto:${contact.email}`} className="lien break-all font-semibold">{contact.email}</a>
             </dd>
+          </div>
+          <div className={row}>
+            <dt className="doux"><MapPin size={28} strokeWidth={1.75} aria-hidden="true" className={icon} />Ville</dt>
+            <dd className="font-semibold">{contact.place}</dd>
           </div>
           {socials.map(({ network, accounts }) => (
             <div key={network} className={row}>

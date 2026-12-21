@@ -4,6 +4,7 @@ export const contact = {
   email: 'seyaadan83@gmail.com',
   phoneLabel: '+243 858 703 809',
   whatsapp: '243858703809',
+  place: 'Kolwezi, Lualaba, RDC',
 };
 
 export const whatsappLink = (text) =>
@@ -81,6 +82,7 @@ export const education = [
 // Réponses tirées uniquement des informations du profil.
 export const faq = [
   ['Pour quels événements puis-je vous inviter ?', 'Je conduis des cérémonies officielles, des conférences et des mariages. Je peux aussi organiser votre événement.'],
+  ['Où travaillez-vous ?', 'À Kolwezi, dans la province du Lualaba, en République démocratique du Congo.'],
   ['Depuis quand êtes-vous maître de cérémonie ?', "Depuis 2019. Je suis aussi manager événementiel depuis 2021, et je dirige OMA-NOVA SARL depuis 2023."],
   ['Qui peut suivre vos formations ?', "Les maîtres de cérémonie, les orateurs et les hôtesses d'accueil. Elles portent sur la maîtrise des cérémonies, la prise de parole en public et l'accueil."],
   ['Quelle est votre formation en ORL et audiologie ?', "J'ai suivi une formation professionnelle en ORL et audiologie à Tanganyika Care, à Bujumbura, au Burundi. Je suis technicien supérieur en ORL et audiologiste-prothésiste depuis 2023."],
