@@ -54,7 +54,7 @@ export const journey = [
     year: 2023,
     roles: [
       { title: 'CEO', place: 'OMA-NOVA SARL' },
-      { title: 'Technicien supérieur en ORL et audiologiste-prothésiste' },
+      { title: 'ORL médical' },
     ],
   },
 ];
@@ -85,7 +85,7 @@ export const faq = [
   ['Où travaillez-vous ?', 'À Kolwezi, dans la province du Lualaba, en République démocratique du Congo.'],
   ['Depuis quand êtes-vous maître de cérémonie ?', "Depuis 2019. Je suis aussi manager événementiel depuis 2021, et je dirige OMA-NOVA SARL depuis 2023."],
   ['Qui peut suivre vos formations ?', "Les maîtres de cérémonie, les orateurs et les hôtesses d'accueil. Elles portent sur la maîtrise des cérémonies, la prise de parole en public et l'accueil."],
-  ['Quelle est votre formation en ORL et audiologie ?', "J'ai suivi une formation professionnelle en ORL et audiologie à Tanganyika Care, à Bujumbura, au Burundi. Je suis technicien supérieur en ORL et audiologiste-prothésiste depuis 2023."],
+  ['Quelle est votre formation en ORL et audiologie ?', "J'ai suivi une formation professionnelle en ORL et audiologie à Tanganyika Care, à Bujumbura, au Burundi. Je suis ORL médical depuis 2023."],
   ['Comment vous contacter ?', 'Par WhatsApp au +243 858 703 809, par e-mail, ou avec le formulaire ci-dessous.'],
 ];
 

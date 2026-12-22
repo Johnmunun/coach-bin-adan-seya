@@ -31,8 +31,8 @@ export default function About() {
         <div>
           <h2 className="titre">Une voix, <em>deux métiers</em></h2>
           <p className="mt-5 max-w-[60ch] doux">
-            Je suis maître de cérémonie, coach et conférencier. Je suis aussi technicien supérieur en
-            ORL et audiologiste-prothésiste. Un métier apprend à s'exprimer, l'autre aide à entendre.
+            Je suis maître de cérémonie, coach et conférencier. Je suis aussi ORL médical.
+            Un métier apprend à s'exprimer, l'autre aide à entendre.
             Depuis 2023, je dirige aussi <span className="whitespace-nowrap">OMA-NOVA SARL</span>.
           </p>
           <ul className="stats mt-8 grid grid-cols-3 bg-base-200">

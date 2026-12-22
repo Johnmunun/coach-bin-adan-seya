@@ -26,7 +26,7 @@ export default function Hero() {
           <p className="mt-4 max-w-[42ch] doux lg:text-lg">
             Maître de cérémonie, coach, conférencier et ORL médical à Kolwezi.
           </p>
-          <p className="mt-4 font-titre text-xl italic lg:text-2xl">Dompter la parole, c'est dompter le monde.</p>
+          <p className="mt-4 font-titre text-xl italic lg:text-2xl">«&nbsp;Dompter la parole, c'est dompter le monde.&nbsp;»</p>
           <div className="mt-7 flex flex-wrap gap-3">
             <a href="#realisations" className="btn btn-primary btn-lg text-base max-sm:flex-auto max-sm:px-3">Voir les réalisations <ArrowRight size={18} aria-hidden="true" className="max-[25rem]:hidden" /></a>
             <a href={whatsappLink(hello)} target="_blank" rel="noreferrer" className="btn btn-outline btn-lg text-base max-sm:flex-auto max-sm:px-3">

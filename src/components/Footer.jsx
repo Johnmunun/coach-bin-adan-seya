@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="page"><div className="footer gap-y-10 py-12 text-base sm:footer-horizontal">
         <div className="max-w-xs">
           <p className="font-titre text-2xl font-bold">Bin Adan Seya</p>
-          <p className="doux">Maître de cérémonie, coach, conférencier et audiologiste-prothésiste.</p>
+          <p className="doux">Maître de cérémonie, coach, conférencier et ORL médical.</p>
         </div>
         <nav aria-label="Plan du site" className="grid-flow-row grid-cols-2 gap-x-8">
           {[...nav.slice(0, -1), ['Questions', '#questions'], nav.at(-1)].map(([label, href]) => (
